@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica dental</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/clinica.css">
+</head>
+<body>
+  <p class="aviso-demo" data-demo>Sitio de demostración con datos ficticios · <a data-plantilla href="../index.html">Ver otros formatos</a></p>
+
+  <header class="barra">
+    <div class="contenedor">
+      <strong data-c="nombre"></strong>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#cita">Cita</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor">
+        <p class="etiqueta" data-c="especialidad"></p>
+        <h1 data-c="eslogan"></h1>
+        <p data-c="descripcion"></p>
+        <p class="acciones">
+          <a class="btn" href="#cita">Agendar cita</a>
+          <a class="btn btn-linea" data-tel href="#">Llamar</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="servicios" class="contenedor bloque">
+      <h2>Nuestros servicios</h2>
+      <div class="servicios" data-servicios></div>
+    </section>
+
+    <section id="cita" class="bloque suave">
+      <div class="contenedor dos">
+        <div>
+          <h2>Agenda tu cita</h2>
+          <p>Completa los datos y se abrirá WhatsApp con el mensaje listo para enviar.</p>
+          <p>Te atiende <strong data-c="profesional"></strong>.</p>
+        </div>
+        <form data-cita>
+          <label>Tu nombre <input name="paciente" required maxlength="60" autocomplete="name"></label>
+          <label>Servicio <select name="servicio" data-opciones></select></label>
+          <label>Horario preferido
+            <select name="turno"><option>Mañana</option><option>Tarde</option></select>
+          </label>
+          <button class="btn" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contacto" class="contenedor bloque">
+      <h2>Visítanos</h2>
+      <p data-c="direccion"></p>
+      <p data-c="horario"></p>
+      <p data-c="telefono"></p>
+      <p class="acciones">
+        <a class="btn" data-mapa href="#">Cómo llegar</a>
+        <a class="btn btn-linea" data-instagram href="#">Instagram</a>
+        <a class="btn btn-linea" data-facebook href="#">Facebook</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>© <span data-anio></span> <span data-c="nombre"></span></footer>
+  <a class="flotante" data-wa="" href="#">WhatsApp</a>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

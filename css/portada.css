@@ -1,0 +1,25 @@
+body { --principal: #1f5eff; --fondo: #f4f6fb; }
+header { padding: 3.5rem 0 2rem; text-align: center; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.2; margin-bottom: .6rem; }
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgb(20 30 60 / .09);
+}
+.muestra { height: 170px; display: grid; place-items: center; font-size: 3.5rem; }
+.m1 { background: linear-gradient(135deg, #d9f0ff, #0b6fa4); }
+.m2 { background: linear-gradient(160deg, #c9f7e4, #0a7c66); }
+.m3 { background: linear-gradient(135deg, #2b2622, #b08d57); }
+.cuerpo { padding: 1.4rem; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
+.cuerpo ul { padding-left: 1.2rem; }
+.cuerpo .btn { margin-top: auto; }
+footer { text-align: center; padding: 1.5rem; font-size: .9rem; }

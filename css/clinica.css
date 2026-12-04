@@ -1,0 +1,21 @@
+body { --principal: #0b6fa4; }
+.barra { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e3e9ef; z-index: 2; }
+.barra .contenedor { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: 1rem 0; }
+.barra nav { display: flex; gap: 1.2rem; }
+.barra nav a { text-decoration: none; }
+.hero { background: linear-gradient(135deg, #e6f5fd, #fff 70%); padding: 5rem 0; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.1; max-width: 16ch; margin: .5rem 0 1rem; }
+.hero p { max-width: 55ch; }
+.etiqueta { color: var(--principal); font-weight: 700; }
+.acciones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+.bloque { padding-block: 3.5rem; scroll-margin-top: 4rem; }
+h2 { margin-bottom: 1.2rem; font-size: 1.8rem; }
+.servicios { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.servicio { border: 1px solid #e3e9ef; border-radius: 12px; padding: 1.4rem; }
+.icono { font-size: 2rem; }
+.suave { background: #f2f7fa; }
+.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+form { display: grid; gap: .9rem; background: #fff; padding: 1.5rem; border-radius: 12px; }
+label { display: grid; gap: .3rem; font-weight: 600; }
+input, select { font: inherit; padding: .65rem; border: 1px solid #b9c6d2; border-radius: 8px; width: 100%; }
+footer { text-align: center; padding: 2rem 1rem 5rem; background: #0f2533; color: #fff; }

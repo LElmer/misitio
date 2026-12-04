@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sitios web para odontólogos</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/portada.css">
+</head>
+<body>
+  <header class="contenedor">
+    <h1>Sitios web rápidos para odontólogos</h1>
+    <p>Elige un formato. Lo personalizamos con tu nombre, colores, servicios y WhatsApp.</p>
+  </header>
+
+  <main class="contenedor grilla">
+    <article class="tarjeta">
+      <div class="muestra m1" aria-hidden="true">🏥</div>
+      <div class="cuerpo">
+        <h2>1. Clínica</h2>
+        <p>Sitio completo que transmite confianza.</p>
+        <ul><li>Servicios y presentación</li><li>Formulario de cita por WhatsApp</li><li>Ubicación y horarios</li></ul>
+        <a class="btn" data-plantilla href="plantillas/clinica.html">Ver ejemplo</a>
+      </div>
+    </article>
+
+    <article class="tarjeta">
+      <div class="muestra m2" aria-hidden="true">📱</div>
+      <div class="cuerpo">
+        <h2>2. Express</h2>
+        <p>Una sola pantalla, ideal para el enlace de Instagram o TikTok.</p>
+        <ul><li>Pensado para celular</li><li>Botones de contacto directos</li><li>La opción más rápida de entregar</li></ul>
+        <a class="btn" data-plantilla href="plantillas/express.html">Ver ejemplo</a>
+      </div>
+    </article>
+
+    <article class="tarjeta">
+      <div class="muestra m3" aria-hidden="true">✨</div>
+      <div class="cuerpo">
+        <h2>3. Estética</h2>
+        <p>Estilo elegante para diseño de sonrisa y tratamientos estéticos.</p>
+        <ul><li>Imagen premium</li><li>Proceso en 3 pasos</li><li>Llamado a valoración</li></ul>
+        <a class="btn" data-plantilla href="plantillas/estetica.html">Ver ejemplo</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>Los datos que aparecen en los ejemplos son ficticios.</footer>
+
+  <script>
+    // La portada solo necesita conservar los parámetros de vista previa
+    document.querySelectorAll("a[data-plantilla]").forEach(function (a) {
+      a.href = a.getAttribute("href") + location.search;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+body {
+  --principal: #c4a06a;
+  --sobre-principal: #1c1815;
+  --radio: 0;
+  --fondo: #1c1815;
+  --texto: #f2ebe0;
+}
+h1, h2, h3, .marca { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+.hero {
+  text-align: center;
+  padding: 6rem 0;
+  background: radial-gradient(circle at 50% 0, #4a3d2e, #1c1815 70%);
+}
+.marca { letter-spacing: .08em; color: var(--principal); }
+.hero h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); line-height: 1.1; margin: 1rem auto; max-width: 14ch; }
+.hero p { max-width: 52ch; margin-inline: auto; }
+.hero .btn { margin-top: 2rem; }
+.bloque { padding-block: 3.5rem; border-top: 1px solid #3d352c; }
+h2 { font-size: 2rem; text-align: center; margin-bottom: 2rem; }
+.servicios, .pasos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.servicio { border: 1px solid #4a4034; padding: 2rem 1.5rem; text-align: center; }
+.servicio h3, .pasos h3 { color: var(--principal); font-size: 1.3rem; }
+.icono { font-size: 1.8rem; }
+.pasos { list-style: none; counter-reset: paso; }
+.pasos li { counter-increment: paso; }
+.pasos li::before { content: "0" counter(paso); font: 2.5rem Georgia, serif; color: var(--principal); }
+.centro { text-align: center; }
+.acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 1.5rem; }
+footer { text-align: center; padding: 2rem; font-size: .85rem; border-top: 1px solid #3d352c; }

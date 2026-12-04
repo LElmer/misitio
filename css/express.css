@@ -1,0 +1,25 @@
+body { --principal: #0a7c66; --radio: 999px; --fondo: #e4f6f0; min-height: 100vh; }
+.tarjeta {
+  width: min(440px, 100% - 2rem);
+  margin: 1.5rem auto;
+  padding: 2rem 1.4rem;
+  background: #fff;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgb(10 90 70 / .15);
+}
+.avatar {
+  width: 96px; height: 96px; margin: 0 auto 1rem;
+  display: grid; place-items: center;
+  border-radius: 50%; background: #d3f1e7; font-size: 3rem;
+}
+h1 { font-size: 1.6rem; line-height: 1.25; }
+.profesional { font-weight: 700; color: var(--principal); }
+.botones { display: grid; gap: .7rem; margin: 1.5rem 0 2rem; }
+h2 { font-size: 1.1rem; margin-bottom: .8rem; }
+.servicios { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-bottom: 1.5rem; }
+.servicio { background: #f1faf7; border-radius: 16px; padding: .9rem .5rem; }
+.servicio h3 { font-size: .9rem; line-height: 1.3; }
+.servicio p { display: none; }
+.icono { font-size: 1.6rem; }
+.dato { font-size: .9rem; color: #52635e; }
